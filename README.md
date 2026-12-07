@@ -27,6 +27,19 @@ This repository is configured for `https://rajatkswain.github.io/`.
 
 No build step is required.
 
+## Content sources
+
+Profile, stack, project and experience data mirror the GitHub profile at
+[github.com/RAJATKSWAIN](https://github.com/RAJATKSWAIN) (profile README, pinned repositories,
+public repo languages) as of December 2026. When the GitHub profile changes, update the
+corresponding blocks in `index.html`:
+
+- Hero, About and profile card — role, company, location, focus.
+- Stack section — databases, languages, tools, ETL/BI tooling, AI-assisted workflow.
+- Selected work — five flagship enterprise platforms, then the open-source cards
+  (LMS_REV_1.0, RMIT Group, Geek Infotech, this portfolio, GitHub profile README).
+- Experience — one timeline entry per role, with its project and delivery highlights.
+
 ## Notes
 
 - Fonts, icons, and Tailwind are loaded from CDNs, so the page needs an internet connection.

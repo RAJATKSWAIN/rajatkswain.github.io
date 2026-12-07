@@ -6,13 +6,13 @@
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#040a0f">
 
-  <title>Rajat Kumar Swain — Oracle Database Engineer &amp; PL/SQL Specialist</title>
-  <meta name="description" content="Rajat Kumar Swain is a Senior Oracle Database Engineer and PL/SQL Specialist building reliable, scalable, high-performance database systems for modern enterprises.">
+  <title>Rajat Kumar Swain — Senior Oracle Database Engineer &amp; PL/SQL Specialist</title>
+  <meta name="description" content="Rajat Kumar Swain is a Senior Oracle Database Engineer and PL/SQL Specialist at InnotechAI Solutions, building reliable, scalable, high-performance database, ETL and reporting systems for modern enterprises.">
   <meta name="author" content="Rajat Kumar Swain">
   <link rel="canonical" href="https://rajatkswain.github.io/">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Rajat Kumar Swain — Oracle Database Engineer &amp; PL/SQL Specialist">
+  <meta property="og:title" content="Rajat Kumar Swain — Senior Oracle Database Engineer &amp; PL/SQL Specialist">
   <meta property="og:description" content="Building reliable, scalable, and high-performance database systems for modern enterprises.">
   <meta property="og:url" content="https://rajatkswain.github.io/">
   <meta name="twitter:card" content="summary">
@@ -4245,6 +4245,151 @@ html:not(.js) .meter__fill {
   }
 }
 
+/* ------------------------------------------------------------
+   19. GitHub snapshot additions — projects, experience, explore
+   ------------------------------------------------------------ */
+@media (min-width: 981px) {
+  .project--half {
+    grid-column: span 6;
+  }
+}
+
+.project__features {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-top: 1rem;
+}
+
+.project__feature {
+  position: relative;
+  padding-left: 0.85rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+.project__feature::before {
+  content: "";
+  position: absolute;
+  top: 0.6rem;
+  left: 0;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: 0.65;
+}
+
+.project__stack a.tag:hover {
+  border-color: var(--line-accent);
+  color: var(--accent);
+}
+
+.project__stack a.tag i {
+  font-size: 0.45rem;
+  opacity: 0.75;
+}
+
+.projects-subhead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.9rem;
+  margin: clamp(2.4rem, 4vw, 3.4rem) 0 1.15rem;
+}
+
+.projects-subhead__rule {
+  height: 1px;
+  flex: 1 1 60px;
+  background: var(--line);
+}
+
+.projects-subhead__link {
+  gap: 0.4rem;
+  color: var(--muted-strong);
+  transition: color 220ms ease;
+}
+
+.projects-subhead__link:hover {
+  color: var(--accent);
+}
+
+.projects-subhead__link i {
+  font-size: 0.5rem;
+}
+
+.timeline-company a {
+  transition: color 220ms ease;
+}
+
+.timeline-company a:hover {
+  color: var(--accent);
+}
+
+.timeline-points {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-top: 0.9rem;
+}
+
+.timeline-points li {
+  position: relative;
+  padding-left: 0.95rem;
+  color: var(--muted);
+  font-size: 0.83rem;
+  line-height: 1.65;
+}
+
+.timeline-points li::before {
+  content: "";
+  position: absolute;
+  top: 0.6rem;
+  left: 0;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: 0.6;
+}
+
+.explore {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 1.5rem;
+  align-items: center;
+  margin-top: 1.1rem;
+  padding: clamp(1.35rem, 2.4vw, 1.85rem);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: linear-gradient(150deg, rgba(10, 22, 31, 0.85), rgba(4, 11, 16, 0.92));
+}
+
+.explore__copy {
+  max-width: 62ch;
+  margin-top: 0.75rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.8;
+}
+
+.explore__tags {
+  justify-content: flex-start;
+}
+
+@media (max-width: 980px) {
+  .explore {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+  }
+}
+
+@media (max-width: 760px) {
+  .projects-subhead {
+    gap: 0.6rem;
+  }
+}
 
   </style>
 
@@ -4254,9 +4399,14 @@ html:not(.js) .meter__fill {
     "@type": "Person",
     "name": "Rajat Kumar Swain",
     "jobTitle": "Senior Oracle Database Engineer & PL/SQL Specialist",
-    "description": "Oracle Developer, Database Engineer, and PL/SQL Specialist building reliable, scalable, high-performance database systems for modern enterprises.",
+    "description": "Senior Oracle Database Engineer and PL/SQL Specialist at InnotechAI Solutions, building reliable, scalable, high-performance database, ETL and reporting systems for financial platforms at scale.",
     "email": "mailto:rajata.swain1@gmail.com",
     "url": "https://rajatkswain.github.io/",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "InnotechAI Solutions Pvt. Ltd.",
+      "url": "https://innotechai.co.in/"
+    },
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Hitech City, Hyderabad",
@@ -4264,7 +4414,8 @@ html:not(.js) .meter__fill {
     },
     "sameAs": [
       "https://www.linkedin.com/in/rajat-kumar-swain-808b84259/",
-      "https://github.com/RAJATKSWAIN"
+      "https://github.com/RAJATKSWAIN",
+      "https://innotechai.co.in/"
     ],
     "alumniOf": {
       "@type": "CollegeOrUniversity",
@@ -4275,7 +4426,14 @@ html:not(.js) .meter__fill {
       "PL/SQL",
       "SQL Performance Tuning",
       "Database Design",
-      "ETL",
+      "Data Modeling",
+      "ETL Pipelines",
+      "SQL*Loader",
+      "Reporting and BI",
+      "JasperReports",
+      "PHP",
+      "MySQL",
+      "Generative AI",
       "Financial Reconciliation",
       "RBI Compliance",
       "Digital Signatures"
@@ -4397,15 +4555,15 @@ html:not(.js) .meter__fill {
             </h1>
 
             <p class="hero__role" data-reveal style="--reveal-delay: 230ms">
-              <span>Oracle Developer</span>
+              <span>Senior Oracle Database Engineer</span>
               <span class="hero__role-sep" aria-hidden="true">·</span>
-              <span>Database Engineer</span>
+              <span>InnotechAI Solutions</span>
               <span class="hero__role-sep" aria-hidden="true">·</span>
               <span>PL/SQL Specialist</span>
             </p>
 
             <p class="hero__tagline" data-reveal style="--reveal-delay: 300ms">
-              Building <strong>reliable</strong>, <strong>scalable</strong>, and <strong>high-performance</strong> database systems for modern enterprises.
+              Building <strong>reliable</strong>, <strong>scalable</strong>, and <strong>high-performance</strong> database systems for modern enterprises — <strong>financial platforms at scale</strong>.
             </p>
 
             <div class="hero__actions" data-reveal style="--reveal-delay: 380ms">
@@ -4480,7 +4638,11 @@ html:not(.js) .meter__fill {
                     </div>
                     <div class="result-row">
                       <dt>role</dt>
-                      <dd>Oracle Developer</dd>
+                      <dd>Senior Oracle Database Engineer</dd>
+                    </div>
+                    <div class="result-row">
+                      <dt>company</dt>
+                      <dd>InnotechAI Solutions Pvt. Ltd.</dd>
                     </div>
                     <div class="result-row">
                       <dt>location</dt>
@@ -4492,7 +4654,7 @@ html:not(.js) .meter__fill {
                     </div>
                     <div class="result-row">
                       <dt>focus</dt>
-                      <dd>PL/SQL · SQL Tuning</dd>
+                      <dd>PL/SQL · SQL Tuning · ETL</dd>
                     </div>
                   </dl>
                 </div>
@@ -4558,7 +4720,7 @@ html:not(.js) .meter__fill {
             </h2>
           </div>
           <p class="section-note">
-            Four years across high-volume transactional systems, complex enterprise applications, and regulated industries.
+            Four-plus years across high-volume transactional systems, enterprise applications, regulated industries — and open-source web work.
           </p>
         </div>
 
@@ -4573,10 +4735,13 @@ html:not(.js) .meter__fill {
                 With <strong>4+ years of experience</strong> across enterprise applications and high-volume transactional systems, I specialize in <strong>Oracle Database technologies</strong>, PL/SQL development, SQL performance tuning, and enterprise database engineering.
               </p>
               <p>
-                My work spans BFSI, Digital Lending, Airline Accounting, Regulatory Compliance, and Digital Signature domains — environments where accuracy, performance, and data integrity are business-critical.
+                My work spans BFSI, Digital Lending, Airline Accounting, Regulatory Compliance, and Digital Signature domains — environments where accuracy, performance, and data integrity are business-critical. That includes loan origination and loan management systems, financial reconciliation, and RBI regulatory reporting.
               </p>
               <p>
-                I focus on making schemas clearer, queries faster, and database delivery more dependable — from the data model to the production query plan.
+                I focus on making schemas clearer, queries faster, and database delivery more dependable — from the data model to the production query plan. Day to day that means PL/SQL packages, procedures, functions, triggers and schedulers, execution-plan analysis, and ETL built with SQL*Loader, external tables and Data Pump.
+              </p>
+              <p>
+                Outside enterprise delivery I publish open-source work on GitHub — Oracle SQL projects, PHP/MySQL institutional websites, and this portfolio — and I build with AI-assisted tooling: GitHub Copilot, LLM integrations, RAG experiments and n8n workflow automation.
               </p>
             </div>
 
@@ -4585,9 +4750,13 @@ html:not(.js) .meter__fill {
               <ul class="domain-list">
                 <li class="tag"><span class="tag__bullet" aria-hidden="true"></span>BFSI</li>
                 <li class="tag"><span class="tag__bullet" aria-hidden="true"></span>Digital Lending</li>
+                <li class="tag"><span class="tag__bullet" aria-hidden="true"></span>LOS &amp; LMS</li>
+                <li class="tag"><span class="tag__bullet" aria-hidden="true"></span>Financial Reconciliation</li>
                 <li class="tag"><span class="tag__bullet" aria-hidden="true"></span>Airline Accounting</li>
+                <li class="tag"><span class="tag__bullet" aria-hidden="true"></span>Regulatory Reporting</li>
                 <li class="tag"><span class="tag__bullet" aria-hidden="true"></span>Regulatory Compliance</li>
                 <li class="tag"><span class="tag__bullet" aria-hidden="true"></span>Digital Signatures</li>
+                <li class="tag"><span class="tag__bullet" aria-hidden="true"></span>Education &amp; EdTech</li>
               </ul>
             </div>
           </div>
@@ -4609,28 +4778,40 @@ html:not(.js) .meter__fill {
               </div>
               <div class="profile-row">
                 <dt><span>02</span>role</dt>
-                <dd>Oracle Developer</dd>
+                <dd>Senior Oracle DB Engineer</dd>
               </div>
               <div class="profile-row">
-                <dt><span>03</span>experience</dt>
+                <dt><span>03</span>company</dt>
+                <dd>InnotechAI Solutions</dd>
+              </div>
+              <div class="profile-row">
+                <dt><span>04</span>experience</dt>
                 <dd>4+ years</dd>
               </div>
               <div class="profile-row">
-                <dt><span>04</span>location</dt>
+                <dt><span>05</span>location</dt>
                 <dd>Hitech City, Hyderabad</dd>
               </div>
               <div class="profile-row">
-                <dt><span>05</span>focus</dt>
-                <dd>PL/SQL · SQL Tuning</dd>
+                <dt><span>06</span>focus</dt>
+                <dd>PL/SQL · Tuning · ETL</dd>
               </div>
               <div class="profile-row">
-                <dt><span>06</span>core</dt>
+                <dt><span>07</span>core</dt>
                 <dd>Oracle 11g · 12c · 19c</dd>
+              </div>
+              <div class="profile-row">
+                <dt><span>08</span>reporting</dt>
+                <dd>JasperReports · Tableau</dd>
+              </div>
+              <div class="profile-row">
+                <dt><span>09</span>github</dt>
+                <dd>github.com/RAJATKSWAIN</dd>
               </div>
             </dl>
 
             <div class="profile-card__foot">
-              <span class="profile-card__foot-status">5 domains</span>
+              <span class="profile-card__foot-status">6 public repos</span>
               <span>5 platforms</span>
             </div>
           </div>
@@ -4682,7 +4863,7 @@ html:not(.js) .meter__fill {
             </h2>
           </div>
           <p class="section-note">
-            Four database engines, two core languages, and the tools behind precise, production-minded database delivery.
+            Four database engines, five languages, reporting and ETL tooling, and the AI-assisted workflow behind production database delivery.
           </p>
         </div>
 
@@ -4803,7 +4984,7 @@ html:not(.js) .meter__fill {
               <div class="tech-card__head">
                 <span class="tech-card__mark" aria-hidden="true"></span>
                 <h3 class="tech-card__title">Languages</h3>
-                <span class="tech-card__count">02</span>
+                <span class="tech-card__count">05</span>
               </div>
               <ul class="language-list">
                 <li class="language-item">
@@ -4816,9 +4997,30 @@ html:not(.js) .meter__fill {
                 <li class="language-item">
                   <span>
                     <span class="language-name">SQL</span>
-                    <span class="language-meta">Querying &amp; tuning</span>
+                    <span class="language-meta">Querying, tuning &amp; analytics</span>
                   </span>
                   <span class="language-glyph" aria-hidden="true">SELECT</span>
+                </li>
+                <li class="language-item">
+                  <span>
+                    <span class="language-name">PHP</span>
+                    <span class="language-meta">Institutional web portals</span>
+                  </span>
+                  <span class="language-glyph" aria-hidden="true">&lt;?php</span>
+                </li>
+                <li class="language-item">
+                  <span>
+                    <span class="language-name">HTML / CSS</span>
+                    <span class="language-meta">Responsive front-ends</span>
+                  </span>
+                  <span class="language-glyph" aria-hidden="true">&lt;/&gt;</span>
+                </li>
+                <li class="language-item">
+                  <span>
+                    <span class="language-name">Shell / Bash</span>
+                    <span class="language-meta">Linux automation &amp; cron</span>
+                  </span>
+                  <span class="language-glyph" aria-hidden="true">#!/bin</span>
                 </li>
               </ul>
             </article>
@@ -4827,7 +5029,7 @@ html:not(.js) .meter__fill {
               <div class="tech-card__head">
                 <span class="tech-card__mark" aria-hidden="true"></span>
                 <h3 class="tech-card__title">Tools</h3>
-                <span class="tech-card__count">09</span>
+                <span class="tech-card__count">13</span>
               </div>
               <ul class="tool-list">
                 <li class="tool-item">
@@ -4852,10 +5054,22 @@ html:not(.js) .meter__fill {
                   <span class="tool-icon"><span class="tool-icon--text">T</span></span>TOAD
                 </li>
                 <li class="tool-item">
+                  <span class="tool-icon"><span class="tool-icon--text">SQL*</span></span>SQL*Plus
+                </li>
+                <li class="tool-item">
                   <span class="tool-icon"><i class="devicon-putty-plain" aria-hidden="true"></i></span>PuTTY
                 </li>
                 <li class="tool-item">
                   <span class="tool-icon"><i class="devicon-subversion-plain" aria-hidden="true"></i></span>SVN
+                </li>
+                <li class="tool-item">
+                  <span class="tool-icon"><span class="tool-icon--text">JR</span></span>JasperReports
+                </li>
+                <li class="tool-item">
+                  <span class="tool-icon"><span class="tool-icon--text">JS</span></span>Jaspersoft Studio
+                </li>
+                <li class="tool-item">
+                  <span class="tool-icon"><span class="tool-icon--text">TB</span></span>Tableau
                 </li>
               </ul>
             </article>
@@ -4864,18 +5078,104 @@ html:not(.js) .meter__fill {
               <div class="tech-card__head">
                 <span class="tech-card__mark" aria-hidden="true"></span>
                 <h3 class="tech-card__title">Concepts</h3>
-                <span class="tech-card__count">07</span>
+                <span class="tech-card__count">10</span>
               </div>
               <div class="concept-tags">
                 <span class="tag"><span class="tag__hash" aria-hidden="true">#</span>SQL Tuning</span>
                 <span class="tag"><span class="tag__hash" aria-hidden="true">#</span>Database Design</span>
-                <span class="tag"><span class="tag__hash" aria-hidden="true">#</span>ETL</span>
+                <span class="tag"><span class="tag__hash" aria-hidden="true">#</span>Data Modeling</span>
+                <span class="tag"><span class="tag__hash" aria-hidden="true">#</span>ETL Pipelines</span>
+                <span class="tag"><span class="tag__hash" aria-hidden="true">#</span>Reporting &amp; BI</span>
                 <span class="tag"><span class="tag__hash" aria-hidden="true">#</span>Financial Reconciliation</span>
                 <span class="tag"><span class="tag__hash" aria-hidden="true">#</span>RBI Compliance</span>
+                <span class="tag"><span class="tag__hash" aria-hidden="true">#</span>Regulatory Reporting</span>
                 <span class="tag"><span class="tag__hash" aria-hidden="true">#</span>Digital Signatures</span>
                 <span class="tag"><span class="tag__hash" aria-hidden="true">#</span>High-Volume Transactions</span>
               </div>
             </article>
+
+            <article class="panel tech-card" data-reveal style="--reveal-delay: 200ms">
+              <div class="tech-card__head">
+                <span class="tech-card__mark" aria-hidden="true"></span>
+                <h3 class="tech-card__title">Reporting &amp; BI</h3>
+                <span class="tech-card__count">04</span>
+              </div>
+              <ul class="tool-list">
+                <li class="tool-item">
+                  <span class="tool-icon"><span class="tool-icon--text">JR</span></span>JasperReports
+                </li>
+                <li class="tool-item">
+                  <span class="tool-icon"><span class="tool-icon--text">JS</span></span>Jaspersoft Studio
+                </li>
+                <li class="tool-item">
+                  <span class="tool-icon"><span class="tool-icon--text">TB</span></span>Tableau
+                </li>
+                <li class="tool-item">
+                  <span class="tool-icon"><i class="devicon-oracle-plain" aria-hidden="true"></i></span>Enterprise Reporting
+                </li>
+              </ul>
+            </article>
+
+            <article class="panel tech-card" data-reveal style="--reveal-delay: 230ms">
+              <div class="tech-card__head">
+                <span class="tech-card__mark" aria-hidden="true"></span>
+                <h3 class="tech-card__title">ETL &amp; Automation</h3>
+                <span class="tech-card__count">06</span>
+              </div>
+              <ul class="tool-list">
+                <li class="tool-item">
+                  <span class="tool-icon"><span class="tool-icon--text">DP</span></span>Data Pump
+                </li>
+                <li class="tool-item">
+                  <span class="tool-icon"><span class="tool-icon--text">LD</span></span>SQL*Loader
+                </li>
+                <li class="tool-item">
+                  <span class="tool-icon"><i class="devicon-oracle-plain" aria-hidden="true"></i></span>External Tables
+                </li>
+                <li class="tool-item">
+                  <span class="tool-icon"><span class="tool-icon--text">SH</span></span>Shell Scripting
+                </li>
+                <li class="tool-item">
+                  <span class="tool-icon"><span class="tool-icon--text">CR</span></span>Cron Jobs
+                </li>
+                <li class="tool-item">
+                  <span class="tool-icon"><span class="tool-icon--text">n8n</span></span>n8n Workflows
+                </li>
+              </ul>
+            </article>
+
+            <article class="panel tech-card tech-card--wide" data-reveal style="--reveal-delay: 260ms">
+              <div class="tech-card__head">
+                <span class="tech-card__mark" aria-hidden="true"></span>
+                <h3 class="tech-card__title">AI-assisted engineering</h3>
+                <span class="tech-card__count">06</span>
+              </div>
+              <div class="concept-tags">
+                <span class="tag"><span class="tag__hash" aria-hidden="true">#</span>GitHub Copilot</span>
+                <span class="tag"><span class="tag__hash" aria-hidden="true">#</span>ChatGPT</span>
+                <span class="tag"><span class="tag__hash" aria-hidden="true">#</span>Prompt Engineering</span>
+                <span class="tag"><span class="tag__hash" aria-hidden="true">#</span>LLM Integration</span>
+                <span class="tag"><span class="tag__hash" aria-hidden="true">#</span>RAG</span>
+                <span class="tag"><span class="tag__hash" aria-hidden="true">#</span>Generative AI</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="explore" data-reveal>
+          <div class="explore__head">
+            <span class="mono-label">Currently exploring</span>
+            <p class="explore__copy">
+              Generative AI, LLM integration, RAG for enterprise knowledge, and prompt engineering — applied to query tuning, ETL design, documentation and debugging. I automate recurring database workflows with n8n and shell scripting.
+            </p>
+          </div>
+          <div class="concept-tags explore__tags">
+            <span class="tag">Generative AI</span>
+            <span class="tag">LLM Integration</span>
+            <span class="tag">RAG</span>
+            <span class="tag">Prompt Engineering</span>
+            <span class="tag">AI-assisted ETL</span>
+            <span class="tag">n8n Automation</span>
           </div>
         </div>
       </div>
@@ -4896,7 +5196,7 @@ html:not(.js) .meter__fill {
             </h2>
           </div>
           <p class="section-note">
-            A body of work spanning lending, airline accounting, regulatory compliance, and digital signatures.
+            Five enterprise platforms spanning lending, airline accounting, regulatory compliance and digital signatures — plus open-source work on GitHub.
           </p>
         </div>
 
@@ -4916,10 +5216,16 @@ html:not(.js) .meter__fill {
               <p class="project__description">
                 An enterprise loan lifecycle processing platform built on Oracle, with PL/SQL-driven business logic and SQL tuned for high-volume transaction processing.
               </p>
+              <ul class="project__features">
+                <li class="project__feature">Loan application, credit evaluation and disbursement workflows</li>
+                <li class="project__feature">Repayment schedules, closure and lifecycle reporting</li>
+                <li class="project__feature">PL/SQL packages with tuned high-volume queries</li>
+              </ul>
               <div class="project__stack">
                 <span class="tag">Oracle</span>
                 <span class="tag">PL/SQL</span>
                 <span class="tag">SQL Tuning</span>
+                <span class="tag">Packages</span>
               </div>
             </div>
             <span class="project__watermark" aria-hidden="true">L</span>
@@ -4941,10 +5247,16 @@ html:not(.js) .meter__fill {
               <p class="project__description">
                 Financial accounting for airline revenue management, backed by Oracle, PL/SQL, and JasperReports.
               </p>
+              <ul class="project__features">
+                <li class="project__feature">Ticket accounting and revenue reconciliation</li>
+                <li class="project__feature">Billing, settlement and financial reporting</li>
+                <li class="project__feature">JasperReports engineering for accounting output</li>
+              </ul>
               <div class="project__stack">
                 <span class="tag">Oracle</span>
                 <span class="tag">PL/SQL</span>
                 <span class="tag">JasperReports</span>
+                <span class="tag">SQL Tuning</span>
               </div>
             </div>
             <span class="project__watermark" aria-hidden="true">R</span>
@@ -4966,10 +5278,16 @@ html:not(.js) .meter__fill {
               <p class="project__description">
                 An enterprise lending ecosystem for NBFCs spanning LOS, LMS, and financial reconciliation.
               </p>
+              <ul class="project__features">
+                <li class="project__feature">Loan Origination System (LOS) and Loan Management System (LMS)</li>
+                <li class="project__feature">Financial reconciliation and settlement modules</li>
+                <li class="project__feature">PL/SQL packages driving the full loan lifecycle</li>
+              </ul>
               <div class="project__stack">
                 <span class="tag">Oracle</span>
                 <span class="tag">PL/SQL</span>
                 <span class="tag">ETL</span>
+                <span class="tag">Reconciliation</span>
               </div>
             </div>
             <span class="project__watermark" aria-hidden="true">m</span>
@@ -4991,10 +5309,16 @@ html:not(.js) .meter__fill {
               <p class="project__description">
                 Automated regulatory reporting for RBI guidelines, driven by Oracle, PL/SQL, and a dependable data pipeline.
               </p>
+              <ul class="project__features">
+                <li class="project__feature">Automated regulatory data flow and reporting runs</li>
+                <li class="project__feature">Data validation, reconciliation and audit trail</li>
+                <li class="project__feature">ETL with SQL*Loader and external tables</li>
+              </ul>
               <div class="project__stack">
                 <span class="tag">Oracle</span>
                 <span class="tag">PL/SQL</span>
                 <span class="tag">Data Pipeline</span>
+                <span class="tag">SQL*Loader</span>
               </div>
             </div>
             <span class="project__watermark" aria-hidden="true">F</span>
@@ -5016,13 +5340,199 @@ html:not(.js) .meter__fill {
               <p class="project__description">
                 An enterprise digital signature and workflow platform, engineered for secure, auditable operations.
               </p>
+              <ul class="project__features">
+                <li class="project__feature">Document workflow schema and lifecycle on Oracle</li>
+                <li class="project__feature">PL/SQL procedures for document validation and signing</li>
+                <li class="project__feature">Audit trail and security validation frameworks</li>
+              </ul>
               <div class="project__stack">
                 <span class="tag">Oracle</span>
                 <span class="tag">PL/SQL</span>
                 <span class="tag">Security</span>
+                <span class="tag">Audit Logging</span>
               </div>
             </div>
             <span class="project__watermark" aria-hidden="true">X</span>
+            <span class="project__corner" aria-hidden="true"></span>
+          </article>
+        </div>
+
+        <div class="projects-subhead" data-reveal>
+          <span class="mono-label">Open source &amp; side builds</span>
+          <span class="projects-subhead__rule" aria-hidden="true"></span>
+          <a class="mono-label projects-subhead__link" href="https://github.com/RAJATKSWAIN" target="_blank" rel="noopener noreferrer">
+            github.com/RAJATKSWAIN
+            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project" data-reveal data-spotlight>
+            <div class="project__top">
+              <span class="project__index">06</span>
+              <span class="project__domain">
+                <i class="fa-solid fa-book" aria-hidden="true"></i>
+                Oracle SQL
+              </span>
+            </div>
+            <div class="project__body">
+              <p class="project__eyebrow">Open source · Repository</p>
+              <h3 class="project__title">LMS_REV_1.0</h3>
+              <p class="project__subtitle">Library Management System</p>
+              <p class="project__description">
+                A complete library management system built on Oracle SQL — schema design with defined relationships, PL/SQL APIs for members, authors, books and circulation, wrapped in robust exception handling.
+              </p>
+              <ul class="project__features">
+                <li class="project__feature">Member, author and book registration with generated IDs</li>
+                <li class="project__feature">Borrow/return transactions with fine calculation</li>
+                <li class="project__feature">Exception handling and version history tracking</li>
+              </ul>
+              <div class="project__stack">
+                <span class="tag">Oracle SQL</span>
+                <span class="tag">PL/SQL</span>
+                <span class="tag">Procedures</span>
+                <span class="tag">Data Modeling</span>
+                <a class="tag" href="https://github.com/RAJATKSWAIN/LMS_REV_1.0" target="_blank" rel="noopener noreferrer">
+                  Repository <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+            <span class="project__watermark" aria-hidden="true">L</span>
+            <span class="project__corner" aria-hidden="true"></span>
+          </article>
+
+          <article class="project" data-reveal style="--reveal-delay: 80ms" data-spotlight>
+            <div class="project__top">
+              <span class="project__index">07</span>
+              <span class="project__domain">
+                <i class="fa-solid fa-school" aria-hidden="true"></i>
+                Education · Web
+              </span>
+            </div>
+            <div class="project__body">
+              <p class="project__eyebrow">Client website · PHP / MySQL</p>
+              <h3 class="project__title">RMIT Group</h3>
+              <p class="project__subtitle">rmitgroups.org · Multi-institution portal</p>
+              <p class="project__description">
+                A multi-institution website for the RMIT Group of Institutions in Berhampur — RMIT, HIT, RMITC and Chirag Public School — with admissions, placements, galleries and notices for each campus.
+              </p>
+              <ul class="project__features">
+                <li class="project__feature">Modular PHP/MySQL pages for four institutions</li>
+                <li class="project__feature">Admissions, placements, RTI, notices and gallery modules</li>
+                <li class="project__feature">SmartCampus ERP integration for fees and student services</li>
+              </ul>
+              <div class="project__stack">
+                <span class="tag">PHP</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">HTML/CSS</span>
+                <span class="tag">Responsive UI</span>
+                <a class="tag" href="https://github.com/RAJATKSWAIN/RMIT-GROUPS" target="_blank" rel="noopener noreferrer">
+                  Repository <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+            <span class="project__watermark" aria-hidden="true">R</span>
+            <span class="project__corner" aria-hidden="true"></span>
+          </article>
+
+          <article class="project" data-reveal style="--reveal-delay: 160ms" data-spotlight>
+            <div class="project__top">
+              <span class="project__index">08</span>
+              <span class="project__domain">
+                <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+                EdTech · Web
+              </span>
+            </div>
+            <div class="project__body">
+              <p class="project__eyebrow">Client website · PHP</p>
+              <h3 class="project__title">Geek Infotech</h3>
+              <p class="project__subtitle">Training institute · Data engineering</p>
+              <p class="project__description">
+                Website for Geek Infotech, a database and data-engineering training institute teaching SQL, PL/SQL, Python, PySpark and cloud data tools such as Azure Data Factory, AWS Glue and Google Dataflow.
+              </p>
+              <ul class="project__features">
+                <li class="project__feature">Course and curriculum pages for data engineering tracks</li>
+                <li class="project__feature">Enquiry flows and batch scheduling information</li>
+                <li class="project__feature">Content-first, SEO-friendly page structure</li>
+              </ul>
+              <div class="project__stack">
+                <span class="tag">PHP</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">HTML/CSS</span>
+                <span class="tag">SEO</span>
+                <a class="tag" href="https://github.com/RAJATKSWAIN/GEEK-INFOTECH" target="_blank" rel="noopener noreferrer">
+                  Repository <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+            <span class="project__watermark" aria-hidden="true">G</span>
+            <span class="project__corner" aria-hidden="true"></span>
+          </article>
+
+          <article class="project project--half" data-reveal data-spotlight>
+            <div class="project__top">
+              <span class="project__index">09</span>
+              <span class="project__domain">
+                <i class="fa-solid fa-globe" aria-hidden="true"></i>
+                Portfolio
+              </span>
+            </div>
+            <div class="project__body">
+              <p class="project__eyebrow">This site · Front-end</p>
+              <h3 class="project__title">rajatkswain.github.io</h3>
+              <p class="project__subtitle">Personal portfolio · GitHub Pages</p>
+              <p class="project__description">
+                The site you are reading — a hand-built single-page portfolio with a custom design system, an SQL-console motif, and no build step, deployed straight from the repository root.
+              </p>
+              <ul class="project__features">
+                <li class="project__feature">CSS custom-property design tokens, fluid type scale and reveal motion</li>
+                <li class="project__feature">Vanilla JavaScript for navigation, scroll progress and form validation</li>
+                <li class="project__feature">Responsive layout down to 300px, with reduced-motion support</li>
+              </ul>
+              <div class="project__stack">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Tailwind CDN</span>
+                <a class="tag" href="https://rajatkswain.github.io/" target="_blank" rel="noopener noreferrer">
+                  Live site <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+            <span class="project__watermark" aria-hidden="true">P</span>
+            <span class="project__corner" aria-hidden="true"></span>
+          </article>
+
+          <article class="project project--half" data-reveal style="--reveal-delay: 80ms" data-spotlight>
+            <div class="project__top">
+              <span class="project__index">10</span>
+              <span class="project__domain">
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
+                Open source
+              </span>
+            </div>
+            <div class="project__body">
+              <p class="project__eyebrow">Documentation · Markdown</p>
+              <h3 class="project__title">GitHub Profile</h3>
+              <p class="project__subtitle">RAJATKSWAIN · Profile README</p>
+              <p class="project__description">
+                A code-driven GitHub profile README: animated SVG headers, live repository analytics cards, a contribution snake, and a curated stack and project showcase kept in version control.
+              </p>
+              <ul class="project__features">
+                <li class="project__feature">URL-driven SVG headers, badges and typing banners</li>
+                <li class="project__feature">Live profile cards for stats, languages and productive hours</li>
+                <li class="project__feature">Structured tech stack, experience and project tables</li>
+              </ul>
+              <div class="project__stack">
+                <span class="tag">Markdown</span>
+                <span class="tag">SVG</span>
+                <span class="tag">Shields.io</span>
+                <a class="tag" href="https://github.com/RAJATKSWAIN/RAJATKSWAIN" target="_blank" rel="noopener noreferrer">
+                  Repository <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+            <span class="project__watermark" aria-hidden="true">M</span>
             <span class="project__corner" aria-hidden="true"></span>
           </article>
         </div>
@@ -5060,13 +5570,19 @@ html:not(.js) .meter__fill {
                 <div class="timeline-card__head">
                   <div>
                     <h3 class="timeline-role">Senior Software Engineer</h3>
-                    <p class="timeline-company">Innotechai Solutions</p>
+                    <p class="timeline-company"><a href="https://innotechai.co.in/" target="_blank" rel="noopener noreferrer">InnotechAI Solutions Pvt. Ltd.</a></p>
                   </div>
                   <span class="timeline-project">SignX</span>
                 </div>
                 <p class="timeline-description">
                   Building on SignX, an enterprise digital signature and workflow platform.
                 </p>
+                <ul class="timeline-points">
+                  <li>Designed the Oracle schema behind document workflow management</li>
+                  <li>Developed PL/SQL procedures for document processing and validation</li>
+                  <li>Optimised transaction performance for high-volume signing operations</li>
+                  <li>Implemented audit-trail and security validation frameworks</li>
+                </ul>
                 <span class="timeline-item__now">Current role</span>
               </article>
             </div>
@@ -5090,6 +5606,11 @@ html:not(.js) .meter__fill {
                 <p class="timeline-description">
                   Delivering automated regulatory reporting for RBI guidelines through the Fulkrum platform.
                 </p>
+                <ul class="timeline-points">
+                  <li>Built automated ETL pipelines for regulatory data processing</li>
+                  <li>Implemented data validation and reconciliation frameworks</li>
+                  <li>Delivered compliance reporting per RBI guidelines</li>
+                </ul>
               </article>
             </div>
           </li>
@@ -5112,6 +5633,11 @@ html:not(.js) .meter__fill {
                 <p class="timeline-description">
                   Working across the miFIN lending ecosystem for NBFCs — LOS, LMS, and financial reconciliation.
                 </p>
+                <ul class="timeline-points">
+                  <li>Developed PL/SQL packages for loan lifecycle management</li>
+                  <li>Implemented financial reconciliation and settlement modules</li>
+                  <li>Optimised complex financial queries for performance</li>
+                </ul>
               </article>
             </div>
           </li>
@@ -5134,6 +5660,11 @@ html:not(.js) .meter__fill {
                 <p class="timeline-description">
                   Supporting REVERA, a financial accounting platform for airline revenue management.
                 </p>
+                <ul class="timeline-points">
+                  <li>Developed financial calculation and reporting procedures</li>
+                  <li>Optimised SQL queries for large accounting datasets</li>
+                  <li>Implemented revenue reconciliation workflows</li>
+                </ul>
               </article>
             </div>
           </li>
@@ -5156,6 +5687,11 @@ html:not(.js) .meter__fill {
                 <p class="timeline-description">
                   Building on LLMS, an enterprise loan lifecycle processing platform.
                 </p>
+                <ul class="timeline-points">
+                  <li>Designed and implemented the loan database architecture</li>
+                  <li>Built PL/SQL workflow procedures for loan processing</li>
+                  <li>Optimised high-volume transaction queries for performance</li>
+                </ul>
               </article>
             </div>
           </li>
@@ -5255,6 +5791,24 @@ html:not(.js) .meter__fill {
                 </span>
                 <i class="fa-solid fa-arrow-up-right-from-square contact-link__arrow" aria-hidden="true"></i>
               </a>
+
+              <a class="contact-link" href="https://innotechai.co.in/" target="_blank" rel="noopener noreferrer">
+                <span class="contact-link__icon"><i class="fa-solid fa-building-columns" aria-hidden="true"></i></span>
+                <span class="contact-link__text">
+                  <span class="contact-link__label">Company</span>
+                  <span class="contact-link__value">innotechai.co.in</span>
+                </span>
+                <i class="fa-solid fa-arrow-up-right-from-square contact-link__arrow" aria-hidden="true"></i>
+              </a>
+
+              <a class="contact-link" href="https://rajatkswain.github.io/" target="_blank" rel="noopener noreferrer">
+                <span class="contact-link__icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></span>
+                <span class="contact-link__text">
+                  <span class="contact-link__label">Portfolio</span>
+                  <span class="contact-link__value">rajatkswain.github.io</span>
+                </span>
+                <i class="fa-solid fa-arrow-up-right-from-square contact-link__arrow" aria-hidden="true"></i>
+              </a>
             </div>
           </div>
 
@@ -5317,7 +5871,7 @@ html:not(.js) .meter__fill {
             <span class="footer-brand__name">Rajat Kumar Swain</span>
           </a>
           <p class="footer-brand__copy">
-            Oracle Developer · Database Engineer · PL/SQL Specialist. Building reliable data systems for modern enterprises.
+            Senior Oracle Database Engineer · PL/SQL Specialist · ETL &amp; reporting. Building reliable financial data systems for modern enterprises — plus open-source work on GitHub.
           </p>
         </div>
 
@@ -5337,6 +5891,9 @@ html:not(.js) .meter__fill {
             </a>
             <a class="footer-social" href="https://github.com/RAJATKSWAIN" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
               <i class="fa-brands fa-github" aria-hidden="true"></i>
+            </a>
+            <a class="footer-social" href="https://innotechai.co.in/" target="_blank" rel="noopener noreferrer" aria-label="InnotechAI Solutions">
+              <i class="fa-solid fa-globe" aria-hidden="true"></i>
             </a>
             <a class="footer-social" href="mailto:rajata.swain1@gmail.com" aria-label="Email">
               <i class="fa-regular fa-envelope" aria-hidden="true"></i>
