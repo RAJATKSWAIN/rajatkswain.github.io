@@ -9,7 +9,47 @@
   <title>Rajat Kumar Swain — Senior Oracle Database Engineer &amp; PL/SQL Specialist</title>
   <meta name="description" content="Rajat Kumar Swain is a Senior Oracle Database Engineer and PL/SQL Specialist at InnotechAI Solutions, building reliable, scalable, high-performance database, ETL and reporting systems for modern enterprises.">
   <meta name="author" content="Rajat Kumar Swain">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://rajatkswain.github.io/">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Rajat Kumar Swain",
+    "url": "https://rajatkswain.github.io/",
+    "jobTitle": "Senior Oracle Database Engineer",
+    "description": "Senior Oracle Database Engineer and PL/SQL Specialist building reliable, scalable database, ETL and reporting systems for modern enterprises.",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "InnotechAI Solutions Pvt. Ltd.",
+      "url": "https://innotechai.co.in/"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Hitech City, Hyderabad",
+      "addressRegion": "Telangana",
+      "addressCountry": "IN"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Biju Pattnaik University of Technology"
+    },
+    "knowsAbout": [
+      "Oracle Database",
+      "PL/SQL",
+      "SQL Performance Tuning",
+      "Database Design",
+      "ETL Pipelines",
+      "JasperReports",
+      "Tableau"
+    ],
+    "sameAs": [
+      "https://github.com/RAJATKSWAIN",
+      "https://www.linkedin.com/in/rajat-kumar-swain-808b84259/"
+    ]
+  }
+  </script>
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Rajat Kumar Swain — Senior Oracle Database Engineer &amp; PL/SQL Specialist">
@@ -884,13 +924,16 @@ main,
   transition:
     color 220ms ease,
     border-color 220ms ease,
-    background-color 220ms ease;
+    background-color 220ms ease,
+    box-shadow 220ms ease,
+    transform 220ms var(--ease-soft);
 }
 
 .mobile-social:hover {
-  border-color: var(--line-accent);
-  background: var(--accent-wash);
-  color: var(--accent);
+  border-color: color-mix(in srgb, var(--brand, var(--accent)) 52%, transparent);
+  background: color-mix(in srgb, var(--brand, var(--accent)) 10%, transparent);
+  color: var(--brand, var(--accent));
+  transform: translateY(-2px);
 }
 
 /* ------------------------------------------------------------
@@ -1047,6 +1090,145 @@ main,
   flex-wrap: wrap;
   gap: 0.75rem;
   margin-top: clamp(1.8rem, 3vw, 2.5rem);
+}
+
+/* Hero social brand links */
+.hero__connect {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 0.9rem;
+  margin-top: 1.45rem;
+}
+
+.hero__connect-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: var(--faint);
+  font-family: var(--font-mono);
+  font-size: 0.56rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.hero__connect-label::after {
+  content: "";
+  width: 24px;
+  height: 1px;
+  background: var(--line-strong);
+}
+
+.hero-socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.hero-social {
+  display: inline-flex;
+  min-height: 34px;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.3rem 0.7rem 0.3rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.012);
+  color: var(--muted-strong);
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.03em;
+  transition:
+    color 240ms ease,
+    border-color 240ms ease,
+    background-color 240ms ease,
+    box-shadow 240ms ease,
+    transform 240ms var(--ease-soft);
+}
+
+.hero-social i {
+  color: var(--brand, var(--accent));
+  font-size: 0.82rem;
+  transition: transform 240ms var(--ease-out);
+}
+
+.hero-social:hover {
+  border-color: color-mix(in srgb, var(--brand, var(--accent)) 52%, transparent);
+  background: color-mix(in srgb, var(--brand, var(--accent)) 9%, transparent);
+  box-shadow: 0 10px 24px -18px var(--brand, var(--accent));
+  color: var(--ink);
+  transform: translateY(-2px);
+}
+
+.hero-social:hover i {
+  transform: scale(1.08);
+}
+
+/* Core stack brand ribbon */
+.hero__brands {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem 1rem;
+  padding-block: 0.85rem;
+  border-top: 1px solid var(--line);
+}
+
+.hero__brands-label {
+  color: var(--faint);
+  font-family: var(--font-mono);
+  font-size: 0.56rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.hero__brands-rule {
+  width: 1px;
+  height: 18px;
+  background: var(--line-strong);
+}
+
+.hero__brands-list {
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem 0.45rem;
+}
+
+.hero-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  padding: 0.3rem 0.55rem;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.02em;
+  transition:
+    color 220ms ease,
+    border-color 220ms ease,
+    background-color 220ms ease,
+    transform 220ms var(--ease-soft);
+}
+
+.hero-brand i {
+  color: var(--brand, var(--muted-strong));
+  font-size: 0.95rem;
+  transition: transform 220ms var(--ease-out);
+}
+
+.hero-brand:hover {
+  border-color: var(--line);
+  background: rgba(255, 255, 255, 0.025);
+  color: var(--ink);
+  transform: translateY(-1px);
+}
+
+.hero-brand:hover i {
+  transform: scale(1.1);
 }
 
 .hero__rail {
@@ -2097,23 +2279,33 @@ main,
   border-radius: 6px;
   background: rgba(1, 6, 10, 0.45);
   font-size: 1.15rem;
+  transition:
+    border-color 260ms ease,
+    background-color 260ms ease,
+    box-shadow 260ms ease;
 }
 
 .tech-logo i {
-  filter: grayscale(1) brightness(1.7);
-  opacity: 0.72;
+  color: var(--brand, var(--muted-strong));
+  opacity: 0.92;
   transition:
-    filter 260ms ease,
-    opacity 260ms ease;
+    opacity 260ms ease,
+    transform 260ms var(--ease-out);
+}
+
+.tech-item:hover .tech-logo {
+  border-color: color-mix(in srgb, var(--brand, var(--accent)) 42%, transparent);
+  background: color-mix(in srgb, var(--brand, var(--accent)) 9%, rgba(1, 6, 10, 0.45));
+  box-shadow: 0 0 22px -12px var(--brand, var(--accent));
 }
 
 .tech-item:hover .tech-logo i {
-  filter: none;
   opacity: 1;
+  transform: scale(1.06);
 }
 
 .tech-logo--text {
-  color: var(--muted-strong);
+  color: var(--brand, var(--muted-strong));
   font-family: var(--font-mono);
   font-size: 0.52rem;
   font-weight: 500;
@@ -2230,23 +2422,33 @@ main,
   border-radius: 4px;
   background: rgba(1, 6, 10, 0.42);
   font-size: 0.78rem;
+  transition:
+    border-color 220ms ease,
+    background-color 220ms ease,
+    box-shadow 220ms ease;
 }
 
 .tool-icon i {
-  filter: grayscale(1) brightness(1.7);
-  opacity: 0.65;
+  color: var(--brand, var(--muted-strong));
+  opacity: 0.9;
   transition:
-    filter 220ms ease,
-    opacity 220ms ease;
+    opacity 220ms ease,
+    transform 220ms var(--ease-out);
+}
+
+.tool-item:hover .tool-icon {
+  border-color: color-mix(in srgb, var(--brand, var(--accent)) 40%, transparent);
+  background: color-mix(in srgb, var(--brand, var(--accent)) 9%, rgba(1, 6, 10, 0.42));
+  box-shadow: 0 0 18px -11px var(--brand, var(--accent));
 }
 
 .tool-item:hover .tool-icon i {
-  filter: none;
   opacity: 1;
+  transform: scale(1.08);
 }
 
 .tool-icon--text {
-  color: var(--muted-strong);
+  color: var(--brand, var(--muted-strong));
   font-family: var(--font-mono);
   font-size: 0.48rem;
   font-weight: 500;
@@ -3010,13 +3212,15 @@ main,
   transition:
     color 240ms ease,
     border-color 240ms ease,
-    background-color 240ms ease;
+    background-color 240ms ease,
+    box-shadow 240ms ease;
 }
 
 .contact-link:hover .contact-link__icon {
-  border-color: var(--line-accent);
-  background: var(--accent-wash);
-  color: var(--accent);
+  border-color: color-mix(in srgb, var(--brand, var(--accent)) 50%, transparent);
+  background: color-mix(in srgb, var(--brand, var(--accent)) 10%, transparent);
+  box-shadow: 0 0 20px -10px var(--brand, var(--accent));
+  color: var(--brand, var(--accent));
 }
 
 .contact-link__text {
@@ -3054,7 +3258,7 @@ main,
 }
 
 .contact-link:hover .contact-link__arrow {
-  color: var(--accent);
+  color: var(--brand, var(--accent));
   transform: translate(2px, -2px);
 }
 
@@ -3346,13 +3550,17 @@ main,
   transition:
     color 220ms ease,
     border-color 220ms ease,
-    background-color 220ms ease;
+    background-color 220ms ease,
+    box-shadow 220ms ease,
+    transform 220ms var(--ease-soft);
 }
 
 .footer-social:hover {
-  border-color: var(--line-accent);
-  background: var(--accent-wash);
-  color: var(--accent);
+  border-color: color-mix(in srgb, var(--brand, var(--accent)) 52%, transparent);
+  background: color-mix(in srgb, var(--brand, var(--accent)) 10%, transparent);
+  box-shadow: 0 10px 22px -16px var(--brand, var(--accent));
+  color: var(--brand, var(--accent));
+  transform: translateY(-2px);
 }
 
 .footer-word {
@@ -3719,6 +3927,19 @@ html:not(.js) .meter__fill {
     line-height: 1.75;
   }
 
+  .hero__connect {
+    margin-top: 1.25rem;
+  }
+
+  .hero__brands {
+    gap: 0.5rem 0.75rem;
+    padding-block: 0.75rem;
+  }
+
+  .hero__brands-rule {
+    display: none;
+  }
+
   .hero__visual {
     max-width: 445px;
     padding-block: 3rem;
@@ -3994,6 +4215,40 @@ html:not(.js) .meter__fill {
   .hero__actions .btn {
     width: 100%;
     justify-content: space-between;
+  }
+
+  .hero__connect {
+    margin-top: 1.15rem;
+  }
+
+  .hero__connect-label::after {
+    display: none;
+  }
+
+  .hero__brands {
+    gap: 0.4rem;
+    padding-block: 0.65rem;
+  }
+
+  .hero__brands-label {
+    display: none;
+  }
+
+  .hero__brands-list {
+    gap: 0.3rem;
+  }
+
+  .hero-brand {
+    padding: 0.4rem;
+    border-color: var(--line-soft);
+  }
+
+  .hero-brand__name {
+    display: none;
+  }
+
+  .hero-brand i {
+    font-size: 1rem;
   }
 
   .hero__visual {
@@ -4518,13 +4773,13 @@ html:not(.js) .meter__fill {
           <a class="mobile-menu__mail" href="mailto:rajata.swain1@gmail.com">rajata.swain1@gmail.com</a>
         </div>
         <div class="mobile-socials">
-          <a class="mobile-social" href="https://www.linkedin.com/in/rajat-kumar-swain-808b84259/" target="_blank" rel="noopener noreferrer" aria-label="Rajat Kumar Swain on LinkedIn">
+          <a class="mobile-social" style="--brand: #0a66c2" href="https://www.linkedin.com/in/rajat-kumar-swain-808b84259/" target="_blank" rel="noopener noreferrer" aria-label="Rajat Kumar Swain on LinkedIn">
             <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
           </a>
-          <a class="mobile-social" href="https://github.com/RAJATKSWAIN" target="_blank" rel="noopener noreferrer" aria-label="Rajat Kumar Swain on GitHub">
+          <a class="mobile-social" style="--brand: #e6edf3" href="https://github.com/RAJATKSWAIN" target="_blank" rel="noopener noreferrer" aria-label="Rajat Kumar Swain on GitHub">
             <i class="fa-brands fa-github" aria-hidden="true"></i>
           </a>
-          <a class="mobile-social" href="mailto:rajata.swain1@gmail.com" aria-label="Email Rajat Kumar Swain">
+          <a class="mobile-social" style="--brand: #ffcf8a" href="mailto:rajata.swain1@gmail.com" aria-label="Email Rajat Kumar Swain">
             <i class="fa-regular fa-envelope" aria-hidden="true"></i>
           </a>
         </div>
@@ -4575,6 +4830,24 @@ html:not(.js) .meter__fill {
                 Contact me
                 <span class="btn__arrow-box" aria-hidden="true"><i class="fa-regular fa-paper-plane"></i></span>
               </a>
+            </div>
+
+            <div class="hero__connect" data-reveal style="--reveal-delay: 430ms">
+              <span class="hero__connect-label">Connect</span>
+              <div class="hero-socials">
+                <a class="hero-social" style="--brand: #0a66c2" href="https://www.linkedin.com/in/rajat-kumar-swain-808b84259/" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                  <span>LinkedIn</span>
+                </a>
+                <a class="hero-social" style="--brand: #e6edf3" href="https://github.com/RAJATKSWAIN" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-brands fa-github" aria-hidden="true"></i>
+                  <span>GitHub</span>
+                </a>
+                <a class="hero-social" style="--brand: #ffcf8a" href="mailto:rajata.swain1@gmail.com">
+                  <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                  <span>Email</span>
+                </a>
+              </div>
             </div>
           </div>
 
@@ -4681,6 +4954,41 @@ html:not(.js) .meter__fill {
                 <span class="float-badge__value">Enterprise data</span>
               </span>
             </div>
+          </div>
+        </div>
+
+        <div class="hero__brands" data-reveal style="--reveal-delay: 450ms" aria-label="Core technology stack">
+          <span class="hero__brands-label">Core stack</span>
+          <span class="hero__brands-rule" aria-hidden="true"></span>
+          <div class="hero__brands-list">
+            <span class="hero-brand" style="--brand: #ff4a3d" title="Oracle" aria-label="Oracle">
+              <i class="devicon-oracle-original" aria-hidden="true"></i>
+              <span class="hero-brand__name">Oracle</span>
+            </span>
+            <span class="hero-brand" style="--brand: #4d9fca" title="MySQL" aria-label="MySQL">
+              <i class="devicon-mysql-plain" aria-hidden="true"></i>
+              <span class="hero-brand__name">MySQL</span>
+            </span>
+            <span class="hero-brand" style="--brand: #6f8ff5" title="PostgreSQL" aria-label="PostgreSQL">
+              <i class="devicon-postgresql-plain" aria-hidden="true"></i>
+              <span class="hero-brand__name">PostgreSQL</span>
+            </span>
+            <span class="hero-brand" style="--brand: #e05252" title="SQL Server" aria-label="Microsoft SQL Server">
+              <i class="devicon-microsoftsqlserver-plain" aria-hidden="true"></i>
+              <span class="hero-brand__name">SQL Server</span>
+            </span>
+            <span class="hero-brand" style="--brand: #f05032" title="Git" aria-label="Git">
+              <i class="devicon-git-plain" aria-hidden="true"></i>
+              <span class="hero-brand__name">Git</span>
+            </span>
+            <span class="hero-brand" style="--brand: #e6edf3" title="GitHub" aria-label="GitHub">
+              <i class="devicon-github-original" aria-hidden="true"></i>
+              <span class="hero-brand__name">GitHub</span>
+            </span>
+            <span class="hero-brand" style="--brand: #fcc624" title="Linux" aria-label="Linux">
+              <i class="devicon-linux-plain" aria-hidden="true"></i>
+              <span class="hero-brand__name">Linux</span>
+            </span>
           </div>
         </div>
 
@@ -4949,28 +5257,28 @@ html:not(.js) .meter__fill {
                 <span class="tech-card__count">04 engines</span>
               </div>
               <div class="tech-databases">
-                <div class="tech-item">
+                <div class="tech-item" style="--brand: #ff4a3d">
                   <span class="tech-logo"><i class="devicon-oracle-original" aria-hidden="true"></i></span>
                   <span class="tech-copy">
                     <span class="tech-name">Oracle</span>
                     <span class="tech-meta">11g · 12c · 19c</span>
                   </span>
                 </div>
-                <div class="tech-item">
+                <div class="tech-item" style="--brand: #4d9fca">
                   <span class="tech-logo"><i class="devicon-mysql-plain" aria-hidden="true"></i></span>
                   <span class="tech-copy">
                     <span class="tech-name">MySQL</span>
                     <span class="tech-meta">Relational database</span>
                   </span>
                 </div>
-                <div class="tech-item">
+                <div class="tech-item" style="--brand: #6f8ff5">
                   <span class="tech-logo"><i class="devicon-postgresql-plain" aria-hidden="true"></i></span>
                   <span class="tech-copy">
                     <span class="tech-name">PostgreSQL</span>
                     <span class="tech-meta">Relational database</span>
                   </span>
                 </div>
-                <div class="tech-item">
+                <div class="tech-item" style="--brand: #e05252">
                   <span class="tech-logo"><i class="devicon-microsoftsqlserver-plain" aria-hidden="true"></i></span>
                   <span class="tech-copy">
                     <span class="tech-name">SQL Server</span>
@@ -5032,44 +5340,44 @@ html:not(.js) .meter__fill {
                 <span class="tech-card__count">13</span>
               </div>
               <ul class="tool-list">
-                <li class="tool-item">
+                <li class="tool-item" style="--brand: #f05032">
                   <span class="tool-icon"><i class="devicon-git-plain" aria-hidden="true"></i></span>Git
                 </li>
-                <li class="tool-item">
+                <li class="tool-item" style="--brand: #e6edf3">
                   <span class="tool-icon"><i class="devicon-github-original" aria-hidden="true"></i></span>GitHub
                 </li>
-                <li class="tool-item">
+                <li class="tool-item" style="--brand: #fc6d26">
                   <span class="tool-icon"><i class="devicon-gitlab-plain" aria-hidden="true"></i></span>GitLab
                 </li>
-                <li class="tool-item">
+                <li class="tool-item" style="--brand: #fcc624">
                   <span class="tool-icon"><i class="devicon-linux-plain" aria-hidden="true"></i></span>Linux
                 </li>
-                <li class="tool-item">
+                <li class="tool-item" style="--brand: #3fa7f5">
                   <span class="tool-icon"><i class="devicon-vscode-plain" aria-hidden="true"></i></span>VS Code
                 </li>
-                <li class="tool-item">
+                <li class="tool-item" style="--brand: #ff4a3d">
                   <span class="tool-icon"><i class="devicon-sqldeveloper-plain" aria-hidden="true"></i></span>SQL Developer
                 </li>
-                <li class="tool-item">
+                <li class="tool-item" style="--brand: #7ac143">
                   <span class="tool-icon"><span class="tool-icon--text">T</span></span>TOAD
                 </li>
-                <li class="tool-item">
-                  <span class="tool-icon"><span class="tool-icon--text">SQL*</span></span>SQL*Plus
+                <li class="tool-item" style="--brand: #ff4a3d">
+                  <span class="tool-icon"><i class="devicon-oracle-original" aria-hidden="true"></i></span>SQL*Plus
                 </li>
-                <li class="tool-item">
+                <li class="tool-item" style="--brand: #ffd156">
                   <span class="tool-icon"><i class="devicon-putty-plain" aria-hidden="true"></i></span>PuTTY
                 </li>
-                <li class="tool-item">
+                <li class="tool-item" style="--brand: #809cc9">
                   <span class="tool-icon"><i class="devicon-subversion-plain" aria-hidden="true"></i></span>SVN
                 </li>
-                <li class="tool-item">
-                  <span class="tool-icon"><span class="tool-icon--text">JR</span></span>JasperReports
+                <li class="tool-item" style="--brand: #46b5f5">
+                  <span class="tool-icon"><i class="fa-solid fa-file-invoice" aria-hidden="true"></i></span>JasperReports
                 </li>
-                <li class="tool-item">
-                  <span class="tool-icon"><span class="tool-icon--text">JS</span></span>Jaspersoft Studio
+                <li class="tool-item" style="--brand: #46b5f5">
+                  <span class="tool-icon"><i class="fa-solid fa-chart-column" aria-hidden="true"></i></span>Jaspersoft Studio
                 </li>
-                <li class="tool-item">
-                  <span class="tool-icon"><span class="tool-icon--text">TB</span></span>Tableau
+                <li class="tool-item" style="--brand: #f28c28">
+                  <span class="tool-icon"><i class="fa-solid fa-chart-simple" aria-hidden="true"></i></span>Tableau
                 </li>
               </ul>
             </article>
@@ -5101,16 +5409,16 @@ html:not(.js) .meter__fill {
                 <span class="tech-card__count">04</span>
               </div>
               <ul class="tool-list">
-                <li class="tool-item">
-                  <span class="tool-icon"><span class="tool-icon--text">JR</span></span>JasperReports
+                <li class="tool-item" style="--brand: #46b5f5">
+                  <span class="tool-icon"><i class="fa-solid fa-file-invoice" aria-hidden="true"></i></span>JasperReports
                 </li>
-                <li class="tool-item">
-                  <span class="tool-icon"><span class="tool-icon--text">JS</span></span>Jaspersoft Studio
+                <li class="tool-item" style="--brand: #46b5f5">
+                  <span class="tool-icon"><i class="fa-solid fa-chart-column" aria-hidden="true"></i></span>Jaspersoft Studio
                 </li>
-                <li class="tool-item">
-                  <span class="tool-icon"><span class="tool-icon--text">TB</span></span>Tableau
+                <li class="tool-item" style="--brand: #f28c28">
+                  <span class="tool-icon"><i class="fa-solid fa-chart-simple" aria-hidden="true"></i></span>Tableau
                 </li>
-                <li class="tool-item">
+                <li class="tool-item" style="--brand: #ff4a3d">
                   <span class="tool-icon"><i class="devicon-oracle-plain" aria-hidden="true"></i></span>Enterprise Reporting
                 </li>
               </ul>
@@ -5123,22 +5431,22 @@ html:not(.js) .meter__fill {
                 <span class="tech-card__count">06</span>
               </div>
               <ul class="tool-list">
-                <li class="tool-item">
-                  <span class="tool-icon"><span class="tool-icon--text">DP</span></span>Data Pump
+                <li class="tool-item" style="--brand: #ff4a3d">
+                  <span class="tool-icon"><i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i></span>Data Pump
                 </li>
-                <li class="tool-item">
-                  <span class="tool-icon"><span class="tool-icon--text">LD</span></span>SQL*Loader
+                <li class="tool-item" style="--brand: #ff4a3d">
+                  <span class="tool-icon"><i class="fa-solid fa-file-import" aria-hidden="true"></i></span>SQL*Loader
                 </li>
-                <li class="tool-item">
-                  <span class="tool-icon"><i class="devicon-oracle-plain" aria-hidden="true"></i></span>External Tables
+                <li class="tool-item" style="--brand: #ff4a3d">
+                  <span class="tool-icon"><i class="fa-solid fa-table-cells-large" aria-hidden="true"></i></span>External Tables
                 </li>
-                <li class="tool-item">
-                  <span class="tool-icon"><span class="tool-icon--text">SH</span></span>Shell Scripting
+                <li class="tool-item" style="--brand: #4eaa25">
+                  <span class="tool-icon"><i class="devicon-bash-plain" aria-hidden="true"></i></span>Shell Scripting
                 </li>
-                <li class="tool-item">
-                  <span class="tool-icon"><span class="tool-icon--text">CR</span></span>Cron Jobs
+                <li class="tool-item" style="--brand: #8fa6ff">
+                  <span class="tool-icon"><i class="fa-regular fa-clock" aria-hidden="true"></i></span>Cron Jobs
                 </li>
-                <li class="tool-item">
+                <li class="tool-item" style="--brand: #ea4b71">
                   <span class="tool-icon"><span class="tool-icon--text">n8n</span></span>n8n Workflows
                 </li>
               </ul>
@@ -5774,7 +6082,7 @@ html:not(.js) .meter__fill {
             </div>
 
             <div class="contact-links">
-              <a class="contact-link" href="https://www.linkedin.com/in/rajat-kumar-swain-808b84259/" target="_blank" rel="noopener noreferrer">
+              <a class="contact-link" style="--brand: #0a66c2" href="https://www.linkedin.com/in/rajat-kumar-swain-808b84259/" target="_blank" rel="noopener noreferrer">
                 <span class="contact-link__icon"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></span>
                 <span class="contact-link__text">
                   <span class="contact-link__label">LinkedIn</span>
@@ -5783,7 +6091,7 @@ html:not(.js) .meter__fill {
                 <i class="fa-solid fa-arrow-up-right-from-square contact-link__arrow" aria-hidden="true"></i>
               </a>
 
-              <a class="contact-link" href="https://github.com/RAJATKSWAIN" target="_blank" rel="noopener noreferrer">
+              <a class="contact-link" style="--brand: #e6edf3" href="https://github.com/RAJATKSWAIN" target="_blank" rel="noopener noreferrer">
                 <span class="contact-link__icon"><i class="fa-brands fa-github" aria-hidden="true"></i></span>
                 <span class="contact-link__text">
                   <span class="contact-link__label">GitHub</span>
@@ -5792,7 +6100,7 @@ html:not(.js) .meter__fill {
                 <i class="fa-solid fa-arrow-up-right-from-square contact-link__arrow" aria-hidden="true"></i>
               </a>
 
-              <a class="contact-link" href="https://innotechai.co.in/" target="_blank" rel="noopener noreferrer">
+              <a class="contact-link" style="--brand: #61f5d2" href="https://innotechai.co.in/" target="_blank" rel="noopener noreferrer">
                 <span class="contact-link__icon"><i class="fa-solid fa-building-columns" aria-hidden="true"></i></span>
                 <span class="contact-link__text">
                   <span class="contact-link__label">Company</span>
@@ -5801,7 +6109,7 @@ html:not(.js) .meter__fill {
                 <i class="fa-solid fa-arrow-up-right-from-square contact-link__arrow" aria-hidden="true"></i>
               </a>
 
-              <a class="contact-link" href="https://rajatkswain.github.io/" target="_blank" rel="noopener noreferrer">
+              <a class="contact-link" style="--brand: #88aaff" href="https://rajatkswain.github.io/" target="_blank" rel="noopener noreferrer">
                 <span class="contact-link__icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></span>
                 <span class="contact-link__text">
                   <span class="contact-link__label">Portfolio</span>
@@ -5886,16 +6194,16 @@ html:not(.js) .meter__fill {
           </nav>
 
           <div class="footer-socials">
-            <a class="footer-social" href="https://www.linkedin.com/in/rajat-kumar-swain-808b84259/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <a class="footer-social" style="--brand: #0a66c2" href="https://www.linkedin.com/in/rajat-kumar-swain-808b84259/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
               <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
             </a>
-            <a class="footer-social" href="https://github.com/RAJATKSWAIN" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <a class="footer-social" style="--brand: #e6edf3" href="https://github.com/RAJATKSWAIN" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
               <i class="fa-brands fa-github" aria-hidden="true"></i>
             </a>
-            <a class="footer-social" href="https://innotechai.co.in/" target="_blank" rel="noopener noreferrer" aria-label="InnotechAI Solutions">
+            <a class="footer-social" style="--brand: #61f5d2" href="https://innotechai.co.in/" target="_blank" rel="noopener noreferrer" aria-label="InnotechAI Solutions">
               <i class="fa-solid fa-globe" aria-hidden="true"></i>
             </a>
-            <a class="footer-social" href="mailto:rajata.swain1@gmail.com" aria-label="Email">
+            <a class="footer-social" style="--brand: #ffcf8a" href="mailto:rajata.swain1@gmail.com" aria-label="Email">
               <i class="fa-regular fa-envelope" aria-hidden="true"></i>
             </a>
           </div>
